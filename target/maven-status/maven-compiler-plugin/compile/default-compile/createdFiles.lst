@@ -1,0 +1,11 @@
+com\tallerwebi\config\DatabaseInitializationConfig.class
+com\tallerwebi\dominio\RepositorioProducto.class
+com\tallerwebi\config\SpringWebConfig.class
+com\tallerwebi\dominio\ServicioProducto.class
+com\tallerwebi\presentacion\ControladorProducto.class
+com\tallerwebi\config\HibernateConfig.class
+com\tallerwebi\dominio\Producto.class
+com\tallerwebi\infraestructura\RespositorioProductoImpl.class
+com\tallerwebi\MyServletInitializer.class
+com\tallerwebi\dominio\excepcion\UsuarioExistente.class
+com\tallerwebi\dominio\ServicioProductoImpl.class

@@ -1,0 +1,9 @@
+com\tallerwebi\integracion\config\SpringWebTestConfig.class
+com\tallerwebi\presentacion\ControladorProductoTest.class
+com\tallerwebi\integracion\config\HibernateTestConfig.class
+com\tallerwebi\infraestructura\RepositorioProductoTest.class
+com\tallerwebi\punta_a_punta\vistas\VistaNuevoUsuario.class
+com\tallerwebi\punta_a_punta\vistas\VistaWeb.class
+com\tallerwebi\punta_a_punta\vistas\VistaLogin.class
+com\tallerwebi\dominio\ServicioProductoTest.class
+com\tallerwebi\punta_a_punta\ReiniciarDB.class

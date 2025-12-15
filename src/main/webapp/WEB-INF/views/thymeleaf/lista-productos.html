@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h1>Lista de Productos</h1>
+<tr th:each="producto : ${productos}">
+    <td th:text="${producto.nombre}"></td>
+    <td th:text="${producto.stock}"></td>
+</tr>
+<form th:action="@{/productos/buscar}" method="POST" class="mb-3">
+    <div class="input-group">
+        <input type="text" name="nombre" class="form-control" placeholder="Buscar por nombre (ej: Mesa)">
+        <button type="submit" class="btn btn-primary">Buscar</button>
+    </div>
+</form>
+</body>
+</html>
